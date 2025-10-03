@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+
+:root{
+  --negro: #000000;
+
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tarjeta principal */
+.boxcard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: hsl(0, 0%, 0%); /* Gris oscuro */
+  min-height: 400px; /* Ajuste para no colapsar */
+  max-height: 500px;
+  width: 100%;
+  max-width: 300px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.25); /* Sombra para resaltar */
+}
+
+/* Imagen de perfil */
+.boxcard .image img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Nombre */
+.boxcard .title p {
+  font-size: 20px;
+  color: hsl(0, 0%, 100%);
+  margin-bottom: 8px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Subtítulo */
+.boxcard .subtitle {
+  font-size: 13px;
+  color: hsl(75, 94%, 57%); /* Amarillo visible */
+  margin-bottom: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Links */
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  padding: 0 15px;
+  font-size: 13px;
+  font-weight: bold;
+  background-color: hsl(0, 0%, 20%);
+  color: hsl(0, 0%, 100%);
+  width: 100%;
+  max-width: 520px;
+  height: 40px;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none; /* Quita el subrayado */
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+ 
+.links[data-type="linkedin"]:last-child{
+  background-color: #0084ff;
+  color: #ffffff;
+  transform: scale(1.05);
+}
